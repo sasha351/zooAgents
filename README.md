@@ -27,7 +27,9 @@ shape (what this repo builds, how to run it, how it's structured)._
 ### Via Zoo Code UI (recommended)
 
 1. Open Zoo Code settings (`Cmd+,` / `Ctrl+,`)
-2. Click **Import** and select `roo-code-settings.json` from this repo
+2. Click **Import** and select either:
+   - `roo-code-settings.yaml` (preferred)
+   - `roo-code-settings.json` (alternative)
 3. Reload the workspace
 4. Franklin (🪁) will appear in the mode selector
 
