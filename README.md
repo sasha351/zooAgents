@@ -22,6 +22,24 @@ shape (what this repo builds, how to run it, how it's structured)._
 | [.roo/rules-franklin/](.roo/rules-franklin/) | Franklin's operating instructions |
 | [.roo/commands/handoff.md](.roo/commands/handoff.md) | The `/handoff` command |
 
+## Importing Franklin mode
+
+### Via Zoo Code UI (recommended)
+
+1. Open Zoo Code settings (`Cmd+,` / `Ctrl+,`)
+2. Click **Import** and select `roo-code-settings.json` from this repo
+3. Reload the workspace
+4. Franklin (🪁) will appear in the mode selector
+
+### Manual setup
+
+If the import doesn't work, manually copy the files:
+- `.roomodes` → your Zoo Code config directory (check docs if unsure where)
+- `.roo/rules-franklin/` → your `.roo/` directory
+- `.roo/commands/handoff.md` → your `.roo/commands/` directory
+
+Reload the workspace; Franklin should appear in the mode selector.
+
 ## Resuming work
 
 Switch to Franklin mode and say:
